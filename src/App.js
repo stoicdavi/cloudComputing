@@ -130,7 +130,7 @@ function App() {
         </section>
       </main>
       <footer className="App-footer">
-        <p>Created with David</p>
+        <p>Created with David's guidance</p>
       </footer>
     </div>
   );
